@@ -79,6 +79,21 @@ The value for each frame is given in a float. Missing values should repeat the l
 |0x00  |4   |float   | value           |
 #### Type 0x04
 Hermit interpolated values using quantized float data at key-frames.
+
+Values at a key-frame are computed using the following formulas:  
+value: p + dp * cp  
+incoming derivative: m0 + dm0 * cm0  
+outgoing derivative: m1 + dm1 * cm1  
+
+Values between key-frames `i` and `i+1`, at frame `index` are computed using:
+```c
+float p0 = value.p + value.dp * keys[i].cp
+float m0 = value.m1 + value.dm1 * keys[i].cm1
+float p1 = value.p + value.dp * keys[i+1].cp
+float m1 = value.m0 + value.dm0 * keys[i+1].cm0
+float t = (float)(index - keys[i].index)/(keys[i+1].index - keys[i].index)
+float val = (2*t^3 - 3*t^2 + 1)*p0 + (t^3 - 2*t^2 + t)*m0 + (-2*t^3 + 3*t^2)*p1 + (t^3 - t^2)*m1;
+```
 ##### Header
 The record data starts with a 24 bytes header giving quantized values bounds.
 
@@ -93,10 +108,6 @@ The record data starts with a 24 bytes header giving quantized values bounds.
 
 ##### Values
 Key-frames have a 8 byte size, they are densely packed.
-Values are computed using the following formulas:  
-value: p + dp * cp  
-incoming derivative: m0 + dm0 * cm0  
-outgoing derivative: m1 + dm1 * cm1  
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|

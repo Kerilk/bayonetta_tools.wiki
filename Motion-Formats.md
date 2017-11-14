@@ -4,19 +4,17 @@ Bayonetta motion files encode skeletal animation data for a given model or model
 
 Nine values per bone and per frame can be encoded (a tenth seems to be possible but is never found) each is associated to an index (6 is the unused index). These values are:
 
-0. translation along axis 0
-1. translation along axis 1
-2. translation along axis 2
-
-
-3. rotation around axis 0
-4. rotation around axis 1
-5. rotation around axis 2
-
-
-7. scaling along axis 0
-8. scaling along axis 1
-9. scaling along axis 2
+|index|value                    |
+|-----|-------------------------|
+|0    | translation along axis 0|
+|1    | translation along axis 1|
+|2    | translation along axis 2|
+|3    | rotation around axis 0  |
+|4    | rotation around axis 1  |
+|5    | rotation around axis 2  |
+|7    | scaling along axis 0    |
+|8    | scaling along axis 1    |
+|9    | scaling along axis 2    |
 
 When a triplet is not present its default value is used. Translations have parent relative offset as default value. Rotations have 0.0 as default values. Scaling values have a default value of 1.0.
 

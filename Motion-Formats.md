@@ -18,9 +18,11 @@ Nine values per bone and per frame can be encoded (a tenth seems to be possible 
 
 When a triplet is not present its default value is used. Translations have parent relative offset as default value. Rotations have 0.0 as default values. Scaling values have a default value of 1.0.
 
+It has to be noted that bone indexes found in motion files are absolute bone index and need to be converted for each model with a table given in the model file.
+
 Values can be encoded in a number of ways ranging from one float value per frame to key-frame interpolated data using half floats.
 
-Motion files use a special type of half floats that will be referenced as **pghalf**: they are IEEE floats with 1 bit sign, 6 bit exponent, 9 bit significand and a bias of 47. Using ruby they can be easily decoded thanks to the [float-formats](https://github.com/jgoizueta/float-formats) gem.
+Motion files use a special type of half floats that will be referenced as **pghalf** (thanks Alquazar<zenhax>): they are IEEE floats with 1 bit sign, 6 bit exponent, 9 bit significand and a bias of 47. Using ruby they can be easily decoded thanks to the [float-formats](https://github.com/jgoizueta/float-formats) gem.
 ```ruby
 require 'float-formats'
 Flt::IEEE.binary :IEEE_binary16_pg, significand: 9, exponent: 6, bias: 47
@@ -38,3 +40,67 @@ s = h.to_bytes # s == "\x00\x5e"
 A c++ decoder can also be found here: [Bayonetta noesis plugin](https://github.com/Kerilk/noesis_bayonetta_pc/blob/9f9dc1932c8c857d5c193934075df981e0240b01/bayonetta_pc/bayonetta_pc.cpp#L544).
 
 Formats are slightly different between Bayonetta and Bayonetta 2 so each one will be presented individually.
+
+# Bayonetta
+## Header
+Every motion file starts with a 16 byte header:
+
+|offset|size|c type  |description        |
+|------|----|--------|-------------------|
+|0x00  |4   |char[4] | "mot\x00"         |
+|0x04  |2   |uint16_t| seems to be flags |
+|0x06  |2   |int16_t | frame count       |
+|0x08  |4   |uint32_t| records offset    |
+|0x0C  |4   |uint32_t| record count      |
+
+## Records
+Records of 12 bytes follow at the offset specified in the header and with the given count. They are tightly packed.
+
+|offset|size|c type  |description      |
+|------|----|--------|-----------------|
+|0x00  |2   |int16_t | bone index      |
+|0x02  |1   |char    | value index     |
+|0x03  |1   |char    | record type     |
+|0x04  |2   |int16_t | value count     |
+|0x06  |2   |int16_t | always -1       |
+|0x08  |4   |float or uint32_t| an union with a float value for type 0x00 or an offset for other types|
+
+### Values
+
+Each different record type corresponds to a different data encoding. Data are located at the offset given in the record (except for type 0x00). Only some of them are known:
+
+#### Type 0x00
+The value is constant over the animation and given by the record float value.
+#### Type 0x01
+The value for each frame is given in a float. Missing values should repeat the last one. Floats are packed.
+|offset|size|c type  |description      |
+|------|----|--------|-----------------|
+|0x00  |4   |float   | value           |
+#### Type 0x04
+Hermit interpolated values using quantized float data at key-frames.
+##### Header
+The record data starts with a 24 bytes header giving quantized values bounds.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |4   |float   | value (p)                             |
+|0x04  |4   |float   | value delta (dp)                      |
+|0x08  |4   |float   | incoming derivative value (m0)        |
+|0x0C  |4   |float   | incoming derivative value delta (dm0) |
+|0x10  |4   |float   | outgoing derivative value (m1)        |
+|0x14  |4   |float   | outgoing derivative value delta (dm1) |
+
+##### Values
+Key-frames have a 8 byte size, they are densely packed.
+Values are computed using the following formulas:
+value: p + dp * cp
+incoming derivative: m0 + dm0 * cm0
+outgoing derivative: m1 + dm1 * cm1
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |2   |uint16_t| absolute frame index                  |
+|0x02  |2   |uint16_t| value quantum (cp)                    |
+|0x04  |2   |uint16_t| incoming derivative quantum (cm0)     |
+|0x06  |2   |uint16_t| outgoing derivative quantum (cm1)     |
+# Bayonetta 2

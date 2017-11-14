@@ -73,6 +73,7 @@ Each different record type corresponds to a different data encoding. Data are lo
 The value is constant over the animation and given by the record float value.
 #### Type 0x01
 The value for each frame is given in a float. Missing values should repeat the last one. Floats are packed.
+
 |offset|size|c type  |description      |
 |------|----|--------|-----------------|
 |0x00  |4   |float   | value           |
@@ -92,10 +93,10 @@ The record data starts with a 24 bytes header giving quantized values bounds.
 
 ##### Values
 Key-frames have a 8 byte size, they are densely packed.
-Values are computed using the following formulas:
-value: p + dp * cp
-incoming derivative: m0 + dm0 * cm0
-outgoing derivative: m1 + dm1 * cm1
+Values are computed using the following formulas:  
+value: p + dp * cp  
+incoming derivative: m0 + dm0 * cm0  
+outgoing derivative: m1 + dm1 * cm1  
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|
@@ -103,4 +104,54 @@ outgoing derivative: m1 + dm1 * cm1
 |0x02  |2   |uint16_t| value quantum (cp)                    |
 |0x04  |2   |uint16_t| incoming derivative quantum (cm0)     |
 |0x06  |2   |uint16_t| outgoing derivative quantum (cm1)     |
+
+#### Type 0x06
+Same as 0x04 with reduced precision and relative frame index encoding
+##### Header
+12 byte size.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
+|0x04  |2   |pghalf  | incoming derivative value (m0)        |
+|0x06  |2   |pghalf  | incoming derivative value delta (dm0) |
+|0x08  |2   |pghlaf  | outgoing derivative value (m1)        |
+|0x10  |2   |pghalf  | outgoing derivative value delta (dm1) |
+
+##### Values
+4 byte size.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |1   |uint8_t | relative frame index                  |
+|0x01  |1   |uint8_t | value quantum (cp)                    |
+|0x02  |1   |uint8_t | incoming derivative quantum (cm0)     |
+|0x03  |1   |uint8_t | outgoing derivative quantum (cm1)     |
+
+#### Type 0x07
+Same as 6 but with absolute frame index
+##### Header
+12 byte size.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
+|0x04  |2   |pghalf  | incoming derivative value (m0)        |
+|0x06  |2   |pghalf  | incoming derivative value delta (dm0) |
+|0x08  |2   |pghlaf  | outgoing derivative value (m1)        |
+|0x10  |2   |pghalf  | outgoing derivative value delta (dm1) |
+
+##### Values
+6 byte size.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |2   |uint16_t| absolute frame index                  |
+|0x02  |1   |uint8_t | dummy, probably for alignment         |
+|0x03  |1   |uint8_t | value quantum (cp)                    |
+|0x04  |1   |uint8_t | incoming derivative quantum (cm0)     |
+|0x05  |1   |uint8_t | outgoing derivative quantum (cm1)     |
+
 # Bayonetta 2

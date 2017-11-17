@@ -166,3 +166,59 @@ Same as 6 but with absolute frame index
 |0x05  |1   |uint8_t | outgoing derivative quantum (cm1)     |
 
 # Bayonetta 2
+Bayonetta 2 format is very close to Bayonetta format. Offset in records are given relatively to the record start rather than relatively to the file start.
+## Header
+Every motion file starts with a 16 byte header:
+
+|offset|size|c type  |description        |
+|------|----|--------|-------------------|
+|0x00  |4   |char[4] | "mot\x00"         |
+|0x04  |4   |uint32_t| unknown           |
+|0x08  |2   |uint16_t| seems to be flags |
+|0x0A  |2   |int16_t | frame count       |
+|0x0C  |4   |uint32_t| records offset    |
+|0x10  |4   |uint32_t| record count      |
+|0x14  |4   |uint32_t| unknown           |
+|0x18  |12  |char[12]| motion name       |
+
+## Records
+Records of 12 bytes follow at the offset specified in the header and with the given count. They are tightly packed.
+
+|offset|size|c type  |description      |
+|------|----|--------|-----------------|
+|0x00  |2   |int16_t | bone index      |
+|0x02  |1   |char    | value index     |
+|0x03  |1   |char    | record type     |
+|0x04  |2   |int16_t | value count     |
+|0x06  |2   |int16_t | always -1       |
+|0x08  |4   |float or uint32_t| an union with a float value for type 0x00 or an offset for other types|
+
+### Values
+
+Each different record type corresponds to a different data encoding. Data are located at the offset given in the record plus the offset of the start of the record (except for type 0x00). Most of them seem to b known:
+
+#### Type 0x00
+The value is constant over the animation and given by the record float value.
+#### Type 0x01
+The value for each frame is given in a float. Missing values should repeat the last one. Floats are packed.
+
+|offset|size|c type  |description      |
+|------|----|--------|-----------------|
+|0x00  |4   |float   | value           |
+
+#### Type 0x02
+The value for each frame is quantized in a 16 bit integer. If some are missing the last is repeated.
+##### Header
+8 byte size.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |4   |float   | value (p)                             |
+|0x04  |4   |float   | value delta (dp)                      |
+
+##### Values
+Densely packed uint16_t.
+
+|offset|size|c type  |description                            |
+|------|----|--------|---------------------------------------|
+|0x00  |2   |uint16_t| value quantum (cp)                    |

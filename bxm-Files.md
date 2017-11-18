@@ -22,7 +22,7 @@ Directly following the header (at offset 0x10) is the node info. This is a list 
 |0x06  |2   |uint16_t| data index. Offset inside the data offset table, for node data and attributes.|
 
 ## Data Offsets
-Directly following the node info (offset: 0x10 + 8* nodeCount). This is a list of structures of 4 bytes, one for each data, densely packed.
+Directly following the node info (offset: 0x10 + 8 * nodeCount). This is a list of structures of 4 bytes, one for each data, densely packed.
 
 |offset|size|c type  |description        |
 |------|----|--------|-------------------|
@@ -30,4 +30,4 @@ Directly following the node info (offset: 0x10 + 8* nodeCount). This is a list o
 |0x02  |2   |uint16_t| value offset      |
 
 ## Data
-A list of zero terminated C strings. Its size is given in the header. Offsets inside this blob are given in the previous table.
+A list of zero terminated C strings (offset: 0x10 + 8 * nodeCount + 4 * dataCount). Its size is given in the header. Offsets inside this blob are given in the previous table.

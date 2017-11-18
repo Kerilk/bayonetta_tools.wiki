@@ -19,7 +19,7 @@ Directly following the header (at offset 0x10) is the node info. This is a list 
 |0x00  |2   |uint16_t| child count       |
 |0x02  |2   |uint16_t| first child index or next sibling list index |
 |0x04  |2   |uint16_t| attribute count.  |
-|0x06  |2   |uint16_t| data index. Offset in side the data offset table, for node data and attributes.|
+|0x06  |2   |uint16_t| data index. Offset inside the data offset table, for node data and attributes.|
 
 ## Data Offsets
 Directly following the node info (offset: 0x10 + 8* nodeCount). This is a list of structures of 4 bytes, one for each data, densely packed.

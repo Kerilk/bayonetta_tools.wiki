@@ -4,13 +4,13 @@ bxm files present in Bayonetta 2. They are especially interesting as they give a
 ## Header
 bxm files start with a 16 byte header.
 
-|offset|size|c type  |description        |
-|------|----|--------|-------------------|
-|0x00  |4   |char[4] | "XML\x00"         |
-|0x04  |4   |uint32_t| seems to be flags |
-|0x08  |2   |uint16_t| node count        |
-|0x0A  |2   |uint16_t| data count        |
-|0x0C  |4   |uint32_t| data size         |
+|offset|size|c type  |description             |
+|------|----|--------|------------------------|
+|0x00  |4   |char[4] | "XML\x00" or "BXM\x00" |
+|0x04  |4   |uint32_t| seems to be flags      |
+|0x08  |2   |uint16_t| node count             |
+|0x0A  |2   |uint16_t| data count             |
+|0x0C  |4   |uint32_t| data size              |
 
 ## Node Info
 Directly following the header (at offset 0x10) is the node info. This is a list of structures of 8 bytes, one for each node, densely packed.

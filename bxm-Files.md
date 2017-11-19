@@ -1,4 +1,5 @@
-bxm files present in Bayonetta 2. They are especially interesting as they give an XML representation of some files rather then a binary representation. The XML data is compressed. They can be decoded using [Bayonetta 2 bxm.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%202%20bxm.bt).
+bxm files present in Bayonetta 2. They are especially interesting as they give an XML representation of some files rather then a binary representation. The XML data is compressed. They can be decoded using [Bayonetta 2 bxm.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%202%20bxm.bt) or for xml output:
+[bxm_decoder.rb](https://github.com/Kerilk/bayonetta_tools/blob/master/bxm_decoder.rb)
 
 ## Header
 bxm files start with a 16 byte header.

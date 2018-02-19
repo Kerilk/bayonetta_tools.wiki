@@ -1,4 +1,4 @@
-Motion files can be decoded using [Bayonetta mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20mot.bt), [Bayonetta 2 mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%202%20mot.bt) and [Nier Automata mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Nier%20Automata%20mot.bt).
+Motion files can be decoded using [Bayonetta mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20mot.bt), [Bayonetta 2 mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%202%20mot.bt), [Nier Automata mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Nier%20Automata%20mot.bt) and [Transformers Devastation mot.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Transformers%20Devastation%20mot.bt).
 
 Bayonetta motion files encode skeletal animation data for a given model or model family, meaning models that share a common skeleton. Each animation is defined for a set number of frames.
 
@@ -382,7 +382,7 @@ Same as 0x07 but with absolute frame index (at least one relative frame index wo
 |0x03  |1   |uint8_t | incoming derivative quantum (cm0)     |
 |0x04  |1   |uint8_t | outgoing derivative quantum (cm1)     |
 
-# Nier Automata
+# Nier Automata and TRANSFORMERS: Devastation
 Nier Automata format is identical to Bayonetta 2 beside two changes:
  - pghalf are replaced with half floats
  - one index is stored in a big endian way even on a small endian architecture

@@ -70,6 +70,7 @@ Also shown during cutscenes, and hidden during normal gameplay. Typically uses g
 ## Mesh 12 - Extra Back Hair
 ### hair_drill3
 Allows Durga/Odette effects.
+BEWARE: Normals are reversed on this mesh.
 
 ![Mesh 12 - Extra Back Hair](https://i.imgur.com/NQUXoTZ.png)
 ## Mesh 13 - Front Bangs

@@ -146,9 +146,87 @@ The following table will describe each bones involved in animation. This table i
 
 | Global Bone Number | Bone Description |
 | ------------------ | ---------------- |
-| 197 | base of neck |
-| 198 | middle of neck |
-| 199 | base of head |
+| 0 | base bone |
+| 1 | base of body|
+| 2 | middle of belly |
+| 3 | top of belly |
+| 4 | base of game neck |
+| 5 | middle of cutscene neck |
+| 6 | base of cutscene head |
+| 7 | right clavicle |
+| 8 | right shoulder |
+| 9 | right shoulder second bone |
+| 10 | right elbow |
+| 11 | right wrist |
+| 12 | right wrist second bone |
+| 13 | left clavicle |
+| 14 | left shoulder |
+| 15 | left shoulder second bone |
+| 16 | left elbow |
+| 17 | left wrist |
+| 18 | left wrist second bone |
+| 19 | hip |
+| 20 | right hip joint |
+| 21 | right knee |
+| 22 | right ankle |
+| 23 | right foot |
+| 24 | left hip joint |
+| 25 | left knee |
+| 26 | left ankle |
+| 27 | left foot |
+| 28 | breast bone |
+| 29 | right elbow second bone |
+| 30 | middle of rigth forearm |
+| 31 | left elbow second bone |
+| 32 | middle of left forearm |
+| 33 | right hip joint second bone |
+| 34 | right knee second bone |
+| 35 | left hip joint second bone |
+| 36 | left knee second bone |
+| 37 | right thumb metacarpal |
+| 38 | right thumb first phalanx |
+| 39 | right thumb second phalanx |
+| 40 | right index finger metacarpal |
+| 41 | right index finger first phalanx |
+| 42 | right index finger second phalanx |
+| 43 | right index finger third phalanx |
+| 44 | right middle finger metacarpal |
+| 45 | right middle finger first phalanx |
+| 46 | right middle finger second phalanx |
+| 47 | right middle finger third phalanx |
+| 48 | right ring finger metacarpal |
+| 49 | right ring finger first phalanx |
+| 50 | right ring finger second phalanx |
+| 51 | right ring finger third phalanx |
+| 52 | right little finger metacarpal |
+| 53 | right little finger first phalanx |
+| 54 | right little finger second phalanx |
+| 55 | right little finger third phalanx |
+| 56 | left thumb metacarpal |
+| 57 | left thumb first phalanx |
+| 58 | left thumb second phalanx |
+| 59 | left index finger metacarpal |
+| 60 | left index finger first phalanx |
+| 61 | left index finger second phalanx |
+| 62 | left index finger third phalanx |
+| 63 | left middle finger metacarpal |
+| 64 | left middle finger first phalanx |
+| 65 | left middle finger second phalanx |
+| 66 | left middle finger third phalanx |
+| 67 | left ring finger metacarpal |
+| 68 | left ring finger first phalanx |
+| 69 | left ring finger second phalanx |
+| 70 | left ring finger third phalanx |
+| 71 | left little finger metacarpal |
+| 72 | left little finger first phalanx |
+| 73 | left little finger second phalanx |
+| 74 | left little finger third phalanx |
+| 78 | air portal attach bone, middle of head |
+| 107 | right butterfly shadow wing |
+| 108 | left butterfly shadow wing |
+| 197 | base of cutscene neck |
+| 198 | middle of cutscene neck |
+| 199 | base of cutscene head |
 | 201 | attach of jaw |
 | 202 | throat |
 | 203 | chin |

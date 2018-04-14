@@ -142,7 +142,7 @@ The mapping between the local and global bone numbers can be obtained, for a giv
 
 ## Animation Relevant Bones and Their Description
 
-The following table will describe each bones involved in animation. This table is a WIP as bones that are used to attached other objects are not fully understood yet.
+The following table will describe each bones involved in animation. This table is a WIP as bones that are used to attached other objects are not fully understood yet. The end of the list (bone 197 and onward) are dedicated to the cutscene head animation.
 
 | Global Bone Number | Bone Description |
 | ------------------ | ---------------- |

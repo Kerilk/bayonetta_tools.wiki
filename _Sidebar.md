@@ -1,0 +1,2 @@
+* [Bayonetta 1 Mesh Arrangement/Numbering](https://github.com/Kerilk/bayonetta_tools/wiki/wmb-Files#bayonetta-1-mesh-arrangementnumbering)
+* [Bayonetta 1 Bone Structure](https://github.com/Kerilk/bayonetta_tools/wiki/wmb-Files#bayonetta-1-bone-structure)

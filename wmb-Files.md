@@ -140,3 +140,64 @@ It has to be noted that in Bayonetta several model share the same animations. Fo
 
 The mapping between the local and global bone numbers can be obtained, for a given model, by the [get_bone_map.rb](https://github.com/Kerilk/bayonetta_tools/blob/master/get_bone_map.rb) command.
 
+## Animation Relevant Bones and Their Description
+
+The following table will describe each bones involved in animation. This table is a WIP as bones that are used to attached other objects are not fully understood yet.
+
+| Global Bone Number | Bone Description |
+| ------------------ | ---------------- |
+| 197 | base of neck |
+| 198 | middle of neck |
+| 199 | base of head |
+| 201 | attach of jaw |
+| 202 | throat |
+| 203 | chin |
+| 204 | upper lip |
+| 205 | upper lip middle left |
+| 206 | upper lip left corner |
+| 207 | lower lip left corner |
+| 208 | lower lip left middle |
+| 209 | lower lip center left |
+| 210 | lower lip center |
+| 211 | upper lip middle right |
+| 212 | lower lip right corner |
+| 213 | upper lip right corner |
+| 214 | lower lip right middle |
+| 215 | lower lip center right |
+| 216 | top of nose bridge |
+| 217 | between chin and lips |
+| 218 | left cheek |
+| 219 | left lower cheek |
+| 220 | left cheekbone |
+| 221 | left jaw joint |
+| 222 | left eye upper eyelid left |
+| 223 | right cheek |
+| 224 | right lower cheek |
+| 225 | right cheekbone |
+| 226 | right jaw joint |
+| 227 | left eye top eyelid center |
+| 228 | left eye left corner |
+| 229 | left eye bottom eyelid left |
+| 230 | left eye bottom eyelid right |
+| 231 | right eye top eyelid center |
+| 232 | right eye right corner |
+| 233 | right eye bottom eyelid right |
+| 234 | right eye bottom eyelid left |
+| 235 | glasses attach point |
+| 236 | left eyebrow right |
+| 237 | left eyebrow center |
+| 238 | left eyebrow left |
+| 239 | right eyebrow left |
+| 240 | right eyebrow center |
+| 241 | right eyebrow right |
+| 242 | left eye |
+| 243 | right eye |
+| 244 | throat |
+| 245 | attach tongue |
+| 246 | middle tongue |
+| 252 | nose |
+| 253 | between nose and upper lip |
+| 254 | left eye upper eyelid right |
+| 255 | tip of tongue |
+| 256 | right eye upper eyelid right |
+| 257 | right eye upper eyelid left |

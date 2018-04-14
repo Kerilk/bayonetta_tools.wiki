@@ -138,3 +138,5 @@ Disappears during cutscenes.
 # Bayonetta 1 Bone Structure
 It has to be noted that in Bayonetta several model share the same animations. For this to work, models need to share a common basic skeleton and motions need to be able to reference it. In model files, bones are numbered from ```0``` to ```bone_count - 1```. Thus in order to have a common numbering between animation swappable model a translation table is provided in each model. Bone numbers inside a model will be called local bone indexes or local bone numbers, and bone numbers shared between models will be called global bone indexes or global bone numbers.
 
+The mapping between the local and global bone numbers can be obtained, for a given model, by the [get_bone_map.rb](https://github.com/Kerilk/bayonetta_tools/blob/master/get_bone_map.rb) command.
+

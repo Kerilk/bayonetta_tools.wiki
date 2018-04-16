@@ -17,7 +17,7 @@ Allows Durga/Odette effects, but also shows transparency as black during cutscen
 ![Mesh 1 - Beehive Hair, Ribbon, Chain, and Earrings](https://i.imgur.com/FR6Kb5o.png)
 ## Mesh 2 - Ribbon
 ### ribon1
-No known attributes.
+Disappears in Chapter XV: A Tower To Truth.
 
 ![Mesh 2 - Ribbon](https://i.imgur.com/2UtWoPD.png)
 ## Mesh 3 - Body Hair

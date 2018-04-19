@@ -151,8 +151,8 @@ The following table will describe each bones involved in animation. This table i
 | 2 | middle of belly |
 | 3 | top of belly |
 | 4 | base of game neck |
-| 5 | middle of cutscene neck |
-| 6 | base of cutscene head |
+| 5 | middle of game neck |
+| 6 | base of game head |
 | 7 | right clavicle |
 | 8 | right shoulder |
 | 9 | right shoulder second bone |
@@ -221,7 +221,7 @@ The following table will describe each bones involved in animation. This table i
 | 72 | left little finger first phalanx |
 | 73 | left little finger second phalanx |
 | 74 | left little finger third phalanx |
-| 78 | air portal attach bone, middle of head |
+| 78 | hair portal attach bone, middle of head |
 | 107 | right butterfly shadow wing |
 | 108 | left butterfly shadow wing |
 | 197 | base of cutscene neck |

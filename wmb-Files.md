@@ -221,7 +221,7 @@ The following table will describe each bones involved in animation. This table i
 | 72 | left little finger first phalanx |
 | 73 | left little finger second phalanx |
 | 74 | left little finger third phalanx |
-| 78 | hair portal attach bone, middle of head |
+| 78 | hair portal attach?, glasses attach, middle of head |
 | 107 | right butterfly shadow wing |
 | 108 | left butterfly shadow wing |
 | 197 | base of cutscene neck |
@@ -261,7 +261,7 @@ The following table will describe each bones involved in animation. This table i
 | 232 | right eye right corner |
 | 233 | right eye bottom eyelid right |
 | 234 | right eye bottom eyelid left |
-| 235 | glasses attach point |
+| 235 | bottom of forehead |
 | 236 | left eyebrow right |
 | 237 | left eyebrow center |
 | 238 | left eyebrow left |

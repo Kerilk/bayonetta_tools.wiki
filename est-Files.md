@@ -3,4 +3,5 @@ est files contain special effects. Example for wp0000.eff of wp0000.dat of Bayon
  - 3.est
  - 5.est
  - 7.est
-contain the gun's jewel sparkles.
+
+contain the gun's jewel sparkles, each file correspond to one of the guns and contains both sparkles (left and right of the gun).

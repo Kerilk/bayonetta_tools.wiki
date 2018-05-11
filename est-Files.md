@@ -1,4 +1,4 @@
-est files contain special effects. They can start to be decoded by using [Bayonetta%20est.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20est.bt). Example for wp0000.eff of wp0000.dat of Bayonetta:
+est files contain special effects. They can start to be decoded by using [Bayonetta est.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20est.bt). Example for wp0000.eff of wp0000.dat of Bayonetta:
  - 1.est
  - 3.est
  - 5.est

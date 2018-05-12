@@ -9,4 +9,5 @@ contain the gun's jewel sparkles, each file corresponds to one of the guns and c
 files:
  - 0.est
  - 2.est
+
 Contain the fireflash when shooting with x, the aura around the gun when shooting with x, the shell decals when shooting with x, plus one unknown effect.

@@ -17,4 +17,4 @@ To the best of the available knowledge, effect are loaded on a per effect file b
 
 This means that provided an effect file is executed at the chosen moment nothing prevents adding ne effects inside the file. Example on the previously mentioned gun sparkle (file 1.est) where you can add other sparkles to the effect:
 
-<img src="https://raw.githubusercontent.com/wiki/Kerilk/bayonetta_tools/images/Increase-Effect-Number.png" width="100">
+<a href="https://raw.githubusercontent.com/wiki/Kerilk/bayonetta_tools/images/Increase-Effect-Number.png"><img src="https://raw.githubusercontent.com/wiki/Kerilk/bayonetta_tools/images/Increase-Effect-Number.png" width="100"></a>

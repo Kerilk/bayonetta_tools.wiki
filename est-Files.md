@@ -11,3 +11,10 @@ files:
  - 2.est
 
 Contain the fireflash when shooting with x, the aura around the gun when shooting with x, the shell decals when shooting with x, plus one unknown effect.
+
+# Effect Management
+To the best of the available knowledge, effect are loaded on a per effect file basis, and should be referenced by their number. On way the game triggers effects is by using effect tracks of seq files which are associated to motion files.
+
+This means that provided an effect file is executed at the chosen moment nothing prevents adding ne effects inside the file. Example on the previously mentioned gun sparkle (file 1.est) where you can add other sparkles to the effect:
+
+<img src="https://raw.githubusercontent.com/wiki/Kerilk/bayonetta_tools/images/Increase-Effect-Number.png" width="100">

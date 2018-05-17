@@ -30,4 +30,33 @@ Records of 20 bytes follow at the offset specified in the header and with the gi
 |0x08  |4   |int32_t | unknown           |
 |0x0C  |4   |uint32_t| entry offset      |
 |0x10  |4   |int32_t | unknown           |
+
+The records describe the bone and the animation track that will be defined, as well as the type of data to expect.
+
+## Entries
+Each of the records with a type different than 0 are associated with an entry in the exp file. Those entry describe how the resulting animation value should be computed. They are located at the absolute offset written in the record and are of the given type. The significance of the flags are unknown for now, they may describe situations when those 
+
+Track describing rotations are expected in degree.
+
+### Entry Type 1: Copy
+Those entries (size: 8 bytes) describe which animation track to copy.
+
+|offset|size|c type  |description        |
+|------|----|--------|-------------------|
+|0x00  |4   |uint32_t| flags             |
+|0x04  |2   |int16_t | bone index        |
+|0x06  |1   |int8_t  | animation track   |
+|0x07  |1   |int8_t  | padding           |
+
+### Entry Type 2: Scaling or Adding
+Those entries (size: 16 bytes) describe which animation track to copy multiplied by a factor or offset by a constant.
+
+|offset|size|c type  |description        |
+|------|----|--------|-------------------|
+|0x00  |4   |uint32_t| flags             |
+|0x04  |2   |int16_t | bone index        |
+|0x06  |1   |int8_t  | animation track   |
+|0x07  |1   |int8_t  | padding           |
+|0x0C  |4   |
+
 # Bayonetta 2 Format

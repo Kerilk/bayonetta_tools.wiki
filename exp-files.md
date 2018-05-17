@@ -57,6 +57,24 @@ Those entries (size: 16 bytes) describe which animation track to copy multiplied
 |0x04  |2   |int16_t | bone index        |
 |0x06  |1   |int8_t  | animation track   |
 |0x07  |1   |int8_t  | padding           |
-|0x0C  |4   |
+|0x08  |4   |int32_t | operation         |
+|0x0C  |4   |float   | value             |
+
+Field operation has been seen as 0 for addition, 4 for multiplication and 0x20004 for absolute value of the animation track then multiply.
+
+### Entry Type 2: Scaling then Adding (and possibly reverse).
+Those entries (size: 24 bytes) describe which animation track to copy multiplied by a factor and then offset by a constant.
+|offset|size|c type  |description        |
+|------|----|--------|-------------------|
+|0x00  |4   |uint32_t| flags             |
+|0x04  |2   |int16_t | bone index        |
+|0x06  |1   |int8_t  | animation track   |
+|0x07  |1   |int8_t  | padding           |
+|0x08  |4   |int32_t | operation1        |
+|0x0C  |4   |float   | value1            |
+|0x10  |4   |int32_t | operation2        |
+|0x14  |4   |float   | value2            |
+
+Field operation has been seen as 0 for addition, 4 for multiplication and 0x20004 for absolute value of the animation track then multiply.
 
 # Bayonetta 2 Format

@@ -64,6 +64,7 @@ Field operation has been seen as 0 for addition, 4 for multiplication and 0x2000
 
 ### Entry Type 2: Scaling then Adding (and possibly reverse).
 Those entries (size: 24 bytes) describe which animation track to copy multiplied by a factor and then offset by a constant.
+
 |offset|size|c type  |description        |
 |------|----|--------|-------------------|
 |0x00  |4   |uint32_t| flags             |

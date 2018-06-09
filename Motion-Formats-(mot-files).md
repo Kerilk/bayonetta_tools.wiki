@@ -384,7 +384,6 @@ Same as 0x07 but with absolute frame index (at least one relative frame index wo
 
 # Nier Automata and TRANSFORMERS: Devastation
 Nier Automata format is identical to Bayonetta 2 beside two changes:
- - pghalf are replaced with half floats
  - one index is stored in a big endian way even on a small endian architecture
 ## Header
 Every motion file starts with a 16 byte header:

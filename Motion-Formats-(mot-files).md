@@ -449,8 +449,8 @@ Same as 0x02 with reduced precision
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|
-|0x00  |2   |half    | value (p)                             |
-|0x02  |2   |half    | value delta (dp)                      |
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
 
 ##### Values
 Densely packed uint8_t.
@@ -535,12 +535,12 @@ Same as 0x05 with reduced precision.
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|
-|0x00  |2   |half    | value (p)                             |
-|0x02  |2   |half    | value delta (dp)                      |
-|0x04  |2   |half    | incoming derivative value (m0)        |
-|0x06  |2   |half    | incoming derivative value delta (dm0) |
-|0x08  |2   |half    | outgoing derivative value (m1)        |
-|0x10  |2   |half    | outgoing derivative value delta (dm1) |
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
+|0x04  |2   |pghalf  | incoming derivative value (m0)        |
+|0x06  |2   |pghalf  | incoming derivative value delta (dm0) |
+|0x08  |2   |pghalf  | outgoing derivative value (m1)        |
+|0x10  |2   |pghalf  | outgoing derivative value delta (dm1) |
 
 ##### Values
 4 byte size.
@@ -559,12 +559,12 @@ Same as 0x06 with relative frame index.
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|
-|0x00  |2   |half    | value (p)                             |
-|0x02  |2   |half    | value delta (dp)                      |
-|0x04  |2   |half    | incoming derivative value (m0)        |
-|0x06  |2   |half    | incoming derivative value delta (dm0) |
-|0x08  |2   |half    | outgoing derivative value (m1)        |
-|0x10  |2   |half    | outgoing derivative value delta (dm1) |
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
+|0x04  |2   |pghalf  | incoming derivative value (m0)        |
+|0x06  |2   |pghalf  | incoming derivative value delta (dm0) |
+|0x08  |2   |pghalf  | outgoing derivative value (m1)        |
+|0x10  |2   |pghalf  | outgoing derivative value delta (dm1) |
 
 ##### Values
 4 byte size.
@@ -583,12 +583,12 @@ Same as 0x07 but with absolute frame index (at least one relative frame index wo
 
 |offset|size|c type  |description                            |
 |------|----|--------|---------------------------------------|
-|0x00  |2   |half    | value (p)                             |
-|0x02  |2   |half    | value delta (dp)                      |
-|0x04  |2   |half    | incoming derivative value (m0)        |
-|0x06  |2   |half    | incoming derivative value delta (dm0) |
-|0x08  |2   |half    | outgoing derivative value (m1)        |
-|0x10  |2   |half    | outgoing derivative value delta (dm1) |
+|0x00  |2   |pghalf  | value (p)                             |
+|0x02  |2   |pghalf  | value delta (dp)                      |
+|0x04  |2   |pghalf  | incoming derivative value (m0)        |
+|0x06  |2   |pghalf  | incoming derivative value delta (dm0) |
+|0x08  |2   |pghalf  | outgoing derivative value (m1)        |
+|0x10  |2   |pghalf  | outgoing derivative value delta (dm1) |
 
 ##### Values
 5 byte size.

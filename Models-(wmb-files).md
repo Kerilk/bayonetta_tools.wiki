@@ -144,138 +144,138 @@ The mapping between the local and global bone numbers can be obtained, for a giv
 
 The following table will describe each bones involved in animation. This table is a WIP as bones that are used to attached other objects are not fully understood yet. The end of the list (bone 197 and onward) are dedicated to the cutscene head animation.
 
-| Global Bone Number | Bone Description |
-| ------------------ | ---------------- |
-| 0 | base bone |
-| 1 | base of body|
-| 2 | middle of belly |
-| 3 | top of belly |
-| 4 | base of game neck |
-| 5 | middle of game neck |
-| 6 | base of game head |
-| 7 | right clavicle |
-| 8 | right shoulder |
-| 9 | right shoulder second bone |
-| 10 | right elbow |
-| 11 | right wrist |
-| 12 | right wrist second bone |
-| 13 | left clavicle |
-| 14 | left shoulder |
-| 15 | left shoulder second bone |
-| 16 | left elbow |
-| 17 | left wrist |
-| 18 | left wrist second bone |
-| 19 | hip |
-| 20 | right hip joint |
-| 21 | right knee |
-| 22 | right ankle |
-| 23 | right foot |
-| 24 | left hip joint |
-| 25 | left knee |
-| 26 | left ankle |
-| 27 | left foot |
-| 28 | breast bone |
-| 29 | right elbow second bone |
-| 30 | middle of rigth forearm |
-| 31 | left elbow second bone |
-| 32 | middle of left forearm |
-| 33 | right hip joint second bone |
-| 34 | right knee second bone |
-| 35 | left hip joint second bone |
-| 36 | left knee second bone |
-| 37 | right thumb metacarpal |
-| 38 | right thumb first phalanx |
-| 39 | right thumb second phalanx |
-| 40 | right index finger metacarpal |
-| 41 | right index finger first phalanx |
-| 42 | right index finger second phalanx |
-| 43 | right index finger third phalanx |
-| 44 | right middle finger metacarpal |
-| 45 | right middle finger first phalanx |
-| 46 | right middle finger second phalanx |
-| 47 | right middle finger third phalanx |
-| 48 | right ring finger metacarpal |
-| 49 | right ring finger first phalanx |
-| 50 | right ring finger second phalanx |
-| 51 | right ring finger third phalanx |
-| 52 | right little finger metacarpal |
-| 53 | right little finger first phalanx |
-| 54 | right little finger second phalanx |
-| 55 | right little finger third phalanx |
-| 56 | left thumb metacarpal |
-| 57 | left thumb first phalanx |
-| 58 | left thumb second phalanx |
-| 59 | left index finger metacarpal |
-| 60 | left index finger first phalanx |
-| 61 | left index finger second phalanx |
-| 62 | left index finger third phalanx |
-| 63 | left middle finger metacarpal |
-| 64 | left middle finger first phalanx |
-| 65 | left middle finger second phalanx |
-| 66 | left middle finger third phalanx |
-| 67 | left ring finger metacarpal |
-| 68 | left ring finger first phalanx |
-| 69 | left ring finger second phalanx |
-| 70 | left ring finger third phalanx |
-| 71 | left little finger metacarpal |
-| 72 | left little finger first phalanx |
-| 73 | left little finger second phalanx |
-| 74 | left little finger third phalanx |
-| 78 | hair portal attach?, glasses attach, middle of head |
-| 107 | right butterfly shadow wing |
-| 108 | left butterfly shadow wing |
-| 197 | base of cutscene neck |
-| 198 | middle of cutscene neck |
-| 199 | base of cutscene head |
-| 201 | attach of jaw |
-| 202 | throat |
-| 203 | chin |
-| 204 | upper lip |
-| 205 | upper lip middle left |
-| 206 | upper lip left corner |
-| 207 | lower lip left corner |
-| 208 | lower lip left middle |
-| 209 | lower lip center left |
-| 210 | lower lip center |
-| 211 | upper lip middle right |
-| 212 | lower lip right corner |
-| 213 | upper lip right corner |
-| 214 | lower lip right middle |
-| 215 | lower lip center right |
-| 216 | top of nose bridge |
-| 217 | between chin and lips |
-| 218 | left cheek |
-| 219 | left lower cheek |
-| 220 | left cheekbone |
-| 221 | left jaw joint |
-| 222 | left eye upper eyelid left |
-| 223 | right cheek |
-| 224 | right lower cheek |
-| 225 | right cheekbone |
-| 226 | right jaw joint |
-| 227 | left eye top eyelid center |
-| 228 | left eye left corner |
-| 229 | left eye bottom eyelid left |
-| 230 | left eye bottom eyelid right |
-| 231 | right eye top eyelid center |
-| 232 | right eye right corner |
-| 233 | right eye bottom eyelid right |
-| 234 | right eye bottom eyelid left |
-| 235 | bottom of forehead |
-| 236 | left eyebrow right |
-| 237 | left eyebrow center |
-| 238 | left eyebrow left |
-| 239 | right eyebrow left |
-| 240 | right eyebrow center |
-| 241 | right eyebrow right |
-| 242 | left eye |
-| 243 | right eye |
-| 244 | throat |
-| 245 | attach tongue |
-| 246 | middle tongue |
-| 252 | nose |
-| 253 | between nose and upper lip |
-| 254 | left eye upper eyelid right |
-| 255 | tip of tongue |
-| 256 | right eye upper eyelid right |
-| 257 | right eye upper eyelid left |
+| Global Bone Number | Parent Bone Number | Bone Description |
+| ------------------ | ------------------ | ---------------- |
+| 0 |   | base bone |
+| 1 | 0 | base of body|
+| 2 | 1 | middle of belly |
+| 3 | 2 | top of belly |
+| 4 | 3 | base of game neck |
+| 5 | 4 | middle of game neck |
+| 6 | 5 | base of game head |
+| 7 | 3 | right clavicle |
+| 8 | 7 | right shoulder |
+| 9 | 8 | right shoulder second bone |
+| 10 | 9 | right elbow |
+| 11 | 10 | right wrist |
+| 12 | 11 | right wrist second bone |
+| 13 | 3 | left clavicle |
+| 14 | 13 | left shoulder |
+| 15 | 14 | left shoulder second bone |
+| 16 | 15 | left elbow |
+| 17 | 16 | left wrist |
+| 18 | 17 | left wrist second bone |
+| 19 | 0 | hip |
+| 20 | 19 | right hip joint |
+| 21 | 20 | right knee |
+| 22 | 21 | right ankle |
+| 23 | 22 | right foot |
+| 24 | 19 | left hip joint |
+| 25 | 24 | left knee |
+| 26 | 25 | left ankle |
+| 27 | 26 | left foot |
+| 28 | 3 | breast bone |
+| 29 | 10 | right elbow second bone |
+| 30 | 10 | middle of rigth forearm |
+| 31 | 16 | left elbow second bone |
+| 32 | 16 | middle of left forearm |
+| 33 | 19 | right hip joint second bone |
+| 34 | 21 | right knee second bone |
+| 35 | 19 | left hip joint second bone |
+| 36 | 25 | left knee second bone |
+| 37 | 12 | right thumb metacarpal |
+| 38 | 37 | right thumb first phalanx |
+| 39 | 38 | right thumb second phalanx |
+| 40 | 12 | right index finger metacarpal |
+| 41 | 40 | right index finger first phalanx |
+| 42 | 41 | right index finger second phalanx |
+| 43 | 42 | right index finger third phalanx |
+| 44 | 12 | right middle finger metacarpal |
+| 45 | 44 | right middle finger first phalanx |
+| 46 | 45 | right middle finger second phalanx |
+| 47 | 46 | right middle finger third phalanx |
+| 48 | 12 | right ring finger metacarpal |
+| 49 | 48 | right ring finger first phalanx |
+| 50 | 49 | right ring finger second phalanx |
+| 51 | 50 | right ring finger third phalanx |
+| 52 | 12 | right little finger metacarpal |
+| 53 | 52 | right little finger first phalanx |
+| 54 | 53 | right little finger second phalanx |
+| 55 | 54 | right little finger third phalanx |
+| 56 | 18 | left thumb metacarpal |
+| 57 | 56 | left thumb first phalanx |
+| 58 | 57 | left thumb second phalanx |
+| 59 | 18 | left index finger metacarpal |
+| 60 | 59 | left index finger first phalanx |
+| 61 | 60 | left index finger second phalanx |
+| 62 | 61 | left index finger third phalanx |
+| 63 | 18 | left middle finger metacarpal |
+| 64 | 63 | left middle finger first phalanx |
+| 65 | 64 | left middle finger second phalanx |
+| 66 | 65 | left middle finger third phalanx |
+| 67 | 18 | left ring finger metacarpal |
+| 68 | 67 | left ring finger first phalanx |
+| 69 | 68 | left ring finger second phalanx |
+| 70 | 69 | left ring finger third phalanx |
+| 71 | 18 | left little finger metacarpal |
+| 72 | 71 | left little finger first phalanx |
+| 73 | 72 | left little finger second phalanx |
+| 74 | 73 | left little finger third phalanx |
+| 78 | 6 | hair portal attach?, glasses attach, middle of head |
+| 107 | 3 or 2 | right butterfly shadow wing |
+| 108 | 3 or 2 | left butterfly shadow wing |
+| 197 | 3 | base of cutscene neck |
+| 198 | 197 | middle of cutscene neck |
+| 199 | 198 | base of cutscene head |
+| 201 | 199 | attach of jaw |
+| 202 | 199 | throat |
+| 203 | 201 | chin |
+| 204 | 199 | upper lip |
+| 205 | 199 | upper lip middle left |
+| 206 | 199 | upper lip left corner |
+| 207 | 199 | lower lip left corner |
+| 208 | 199 | lower lip left middle |
+| 209 | 201 | lower lip center left |
+| 210 | 201 | lower lip center |
+| 211 | 199 | upper lip middle right |
+| 212 | 199 | lower lip right corner |
+| 213 | 199 | upper lip right corner |
+| 214 | 199 | lower lip right middle |
+| 215 | 201 | lower lip center right |
+| 216 | 199 | top of nose bridge |
+| 217 | 201 | between chin and lips |
+| 218 | 199 | left cheek |
+| 219 | 199 | left lower cheek |
+| 220 | 199 | left cheekbone |
+| 221 | 199 | left jaw joint |
+| 222 | 199 | left eye upper eyelid left |
+| 223 | 199 | right cheek |
+| 224 | 199 | right lower cheek |
+| 225 | 199 | right cheekbone |
+| 226 | 199 | right jaw joint |
+| 227 | 199 | left eye top eyelid center |
+| 228 | 199 | left eye left corner |
+| 229 | 199 | left eye bottom eyelid left |
+| 230 | 199 | left eye bottom eyelid right |
+| 231 | 199 | right eye top eyelid center |
+| 232 | 199 | right eye right corner |
+| 233 | 199 | right eye bottom eyelid right |
+| 234 | 199 | right eye bottom eyelid left |
+| 235 | 199 | bottom of forehead |
+| 236 | 199 | left eyebrow right |
+| 237 | 199 | left eyebrow center |
+| 238 | 199 | left eyebrow left |
+| 239 | 199 | right eyebrow left |
+| 240 | 199 | right eyebrow center |
+| 241 | 199 | right eyebrow right |
+| 242 | 199 | left eye |
+| 243 | 199 | right eye |
+| 244 | 199 | throat |
+| 245 | 201 | attach tongue |
+| 246 | 201 | middle tongue |
+| 252 | 199 | nose |
+| 253 | 199 | between nose and upper lip |
+| 254 | 199 | left eye upper eyelid right |
+| 255 | 246 | tip of tongue |
+| 256 | 199 | right eye upper eyelid right |
+| 257 | 199 | right eye upper eyelid left |

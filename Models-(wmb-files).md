@@ -78,12 +78,12 @@ Allows Durga/Odette effects.
 ![Mesh 13 - Front Bangs](https://i.imgur.com/VgZ8zP6.png)
 ## Mesh 14 - Chains & Emblems
 ### chain
-Disappears before summoning Wicked Weaves (applies to `pl0000`, `pl004b`, & `pl0064`).
+Disappears before summoning Wicked Weaves but stays during Infernal Summons (applies to `pl0000`, `pl004b`, & `pl0064`).
 
 ![Mesh 14 - Chains & Emblems](https://i.imgur.com/EZMByvV.png)
 ## Mesh 15 - Trapezoid
 ### glass_renz
-Disappears before summoning Wicked Weaves but stays during Infernal Summons (applies to `pl0000`, `pl004b`, & `pl0064`).
+No known attributes.
 
 ![Mesh 15 - Trapezoid](https://i.imgur.com/BsjFU0V.png)
 ## Mesh 16 - Right Cutscene Hand / Mesh 17 - Left Cutscene Hand

@@ -17,12 +17,12 @@ Allows Durga/Odette effects, but also shows transparency as black during cutscen
 ![Mesh 1 - Beehive Hair, Ribbon, Chain, and Earrings](https://i.imgur.com/FR6Kb5o.png)
 ## Mesh 2 - Ribbon
 ### ribon1
-Disappears in Chapter XV: A Tower To Truth.
+Disappears during Chapter XII: The Broken Sky to Epilogue. Bayonetta gives her ribbon to Cereza in Chapter XII, which also reflects in the player model.
 
 ![Mesh 2 - Ribbon](https://i.imgur.com/2UtWoPD.png)
-## Mesh 3 - Body Hair
+## Mesh 3 - Body Hair / Transition Hair
 ### change_hair
-Disappears before summoning Wicked Weaves (applies to `pl0000`, `pl004b`, & `pl0064`).
+Disappears before summoning Wicked Weaves and Infernal Summons (applies to `pl0000`, `pl004b`, & `pl0064`).
 
 ![Mesh 3 - Body Hair](https://i.imgur.com/fVtNIKf.png)
 ## Mesh 4 - Breast Hair
@@ -32,7 +32,7 @@ Also disappears before summoning Wicked Weaves (applies to `pl0000`, `pl004b`, &
 ![Mesh 4 - Breast Hair](https://i.imgur.com/2arl46d.png)
 ## Mesh 5 - Breast Cover
 ### boin_hair2
-Hidden when not summoning Wicked Weaves (applies to `pl0000`, `pl004b`, & `pl0064`). Allows Durga/Odette effects.
+Hidden when not summoning Wicked Weaves, appears while summoning it (applies to `pl0000`, `pl004b`, & `pl0064`). Allows Durga/Odette effects.
 
 ![Mesh 5 - Breast Cover](https://i.imgur.com/jczSXzQ.png)
 ## Mesh 6 - Side Bangs
@@ -47,12 +47,12 @@ Allows Durga/Odette effects.
 ![Mesh 7 - Back Hair](https://i.imgur.com/tl5i7O6.png)
 ## Mesh 8 - In-game Face and Eyes
 ### face_game
-Shown during normal gameplay, and hidden during cutscenes. Typically uses bones `3` - `6`.
+Shown during normal gameplay, and hidden during cutscenes. Typically uses bones `003` - `006`.
 
 ![Mesh 8 - In-game Face and Eyes](https://i.imgur.com/7aGTwFN.png)
 ## Mesh 9 - In-game Eyeshadow, Eyebrows, & Eyelashes
 ### eye_kage_game
-Also shown during normal gameplay, and hidden during cutscenes. Uses bone `6` only.
+Also shown during normal gameplay, and hidden during cutscenes. Uses bone `006` only.
 
 ![Mesh 9 - In-game Eyeshadow, Eyebrows, & Eyelashes](https://i.imgur.com/w3WXAqC.png)
 ## Mesh 10 - Cutscene Face, Mouth, & Eyes
@@ -83,7 +83,7 @@ Disappears before summoning Wicked Weaves (applies to `pl0000`, `pl004b`, & `pl0
 ![Mesh 14 - Chains & Emblems](https://i.imgur.com/EZMByvV.png)
 ## Mesh 15 - Trapezoid
 ### glass_renz
-No known attributes.
+Disappears before summoning Wicked Weaves but stays during Infernal Summons (applies to `pl0000`, `pl004b`, & `pl0064`).
 
 ![Mesh 15 - Trapezoid](https://i.imgur.com/BsjFU0V.png)
 ## Mesh 16 - Right Cutscene Hand / Mesh 17 - Left Cutscene Hand
@@ -123,17 +123,21 @@ Visible during gameplay, also used during cutscenes. Disappears when Jeanne hold
 ![Mesh 26 - Gem](https://i.imgur.com/DIU6uNb.png)
 ## Mesh 27 - Mole Cover
 ### hokuro_cover
-Disappears during cutscenes.
+`Mole cover` when translated, appears only on imposter Bayonetta (Joy) after taking Cereza.
 
 ![Mesh 27 - Mole Cover](https://i.imgur.com/ZSLx3Sc.png)
 ## Mesh 28 - Glasses
 ### glass
+Should be bound to global bone `078`.
 
 ![Mesh 28 - Glasses](https://i.imgur.com/rob0vHM.png)
 ## Mesh 29 - Lenses
 ### glass_renz1
+Should be bound to global bone `078`.
 
 ![Mesh 29 - Lenses](https://i.imgur.com/1Tshyf6.png)
+
+Note: The game does not mind models having less than or more than 30 meshes.
 
 # Bayonetta 1 Bone Structure
 It has to be noted that in Bayonetta several model share the same animations. For this to work, models need to share a common basic skeleton and motions need to be able to reference it. In model files, bones are numbered from ```0``` to ```bone_count - 1```. Thus in order to have a common numbering between animation swappable model a translation table is provided in each model. Bone numbers inside a model will be called local bone indexes or local bone numbers, and bone numbers shared between models will be called global bone indexes or global bone numbers.
@@ -221,7 +225,7 @@ The following table will describe each bones involved in animation. This table i
 | 72 | 71 | left little finger first phalanx |
 | 73 | 72 | left little finger second phalanx |
 | 74 | 73 | left little finger third phalanx |
-| 78 | 6 | hair portal attach?, glasses attach, middle of head |
+| 78 | 6 | glasses attach, middle of head |
 | 107 | 3 or 2 | right butterfly shadow wing |
 | 108 | 3 or 2 | left butterfly shadow wing |
 | 197 | 3 | base of cutscene neck |

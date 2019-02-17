@@ -231,21 +231,21 @@ The following table will describe each bones involved in animation. This table i
 | 197 | 3 | base of cutscene neck |
 | 198 | 197 | middle of cutscene neck |
 | 199 | 198 | base of cutscene head |
-| 201 | 199 | attach of jaw |
+| 201 | 199 | jaw hinge |
 | 202 | 199 | throat |
 | 203 | 201 | chin |
-| 204 | 199 | upper lip |
+| 204 | 199 | upper lip center |
 | 205 | 199 | upper lip middle left |
-| 206 | 199 | upper lip left corner |
-| 207 | 199 | lower lip left corner |
-| 208 | 199 | lower lip left middle |
-| 209 | 201 | lower lip center left |
+| 206 | 199 | upper lip far left |
+| 207 | 199 | lower lip far left |
+| 208 | 199 | lower lip middle left 2 |
+| 209 | 201 | lower lip middle left 1 |
 | 210 | 201 | lower lip center |
 | 211 | 199 | upper lip middle right |
-| 212 | 199 | lower lip right corner |
-| 213 | 199 | upper lip right corner |
-| 214 | 199 | lower lip right middle |
-| 215 | 201 | lower lip center right |
+| 212 | 199 | lower lip far right |
+| 213 | 199 | upper lip far right |
+| 214 | 199 | lower lip middle right 2 |
+| 215 | 201 | lower lip middle right 1 |
 | 216 | 199 | top of nose bridge |
 | 217 | 201 | between chin and lips |
 | 218 | 199 | left cheek |

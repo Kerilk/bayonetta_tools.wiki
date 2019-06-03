@@ -1,4 +1,4 @@
-THIS SECTIoN IS TO BE REWORKED, INFORMATION IS OUTDATED. SEE THE CORRESPONDING BINARY TEMPLATE OR THE CODE OF THE NOESIS BAYONETTA PC PLUGIN.
+THIS SECTION IS TO BE REWORKED, INFORMATION IS OUTDATED. SEE THE CORRESPONDING BINARY TEMPLATE OR THE CODE OF THE NOESIS BAYONETTA PC PLUGIN.
 
 exp files are the second animation related files, together with mot files. They can be read by using the binary templates [Bayonetta exp.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20exp.bt), [Bayonetta WiiU exp.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%20WiiU%20exp.bt) and [Bayonetta 2 exp.bt](https://github.com/Kerilk/bayonetta_tools/blob/master/binary_templates/Bayonetta%202%20exp.bt).
 

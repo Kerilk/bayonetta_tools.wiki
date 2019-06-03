@@ -38,6 +38,7 @@ s = h.to_bytes # s == "\x00\x5e"
 ```
 
 A c++ decoder can also be found here: [Bayonetta noesis plugin](https://github.com/Kerilk/noesis_bayonetta_pc/blob/9f9dc1932c8c857d5c193934075df981e0240b01/bayonetta_pc/bayonetta_pc.cpp#L544).
+A faster c decoder/encoder can be found here [libbin pghalf decoder](https://github.com/Kerilk/libbin/blob/master/ext/libbin/pghalf.c).
 
 Formats are slightly different between Bayonetta and Bayonetta 2 so each one will be presented individually.
 
@@ -71,17 +72,57 @@ Each different record type corresponds to a different data encoding. Data are lo
 
 #### Type 0x00
 The value is constant over the animation and given by the record float value.
+
 #### Type 0x01
 The value for each frame is given in a float. Missing values should repeat the last one. Floats are packed.
 
 |offset|size|c type  |description      |
 |------|----|--------|-----------------|
 |0x00  |4   |float   | value           |
+
+#### Type 0x02
+Hermit interpolated values using float data at key-frames.
+
+|offset|size|c type  |description                     |
+|------|----|--------|--------------------------------|
+|0x00  |2   |uint16_t| absolute frame index           |
+|0x02  |2   |uint16_t| padding                        |
+|0x04  |4   |float   | value (p)                      |
+|0x08  |4   |float   | incoming derivative value (m0) |
+|0x0C  |4   |float   | outgoing derivative value (m1  |
+
+Values between key-frames `i` and `i+1`, at frame `index` are computed using:
+```c
+float p0 = keys[i].p
+float m0 = keys[i].m1
+float p1 = keys[i+1].p
+float m1 = keys[i+1].m0
+float t = (float)(index - keys[i].index)/(keys[i+1].index - keys[i].index)
+float val = (2*t^3 - 3*t^2 + 1)*p0 + (t^3 - 2*t^2 + t)*m0 + (-2*t^3 + 3*t^2)*p1 + (t^3 - t^2)*m1;
+```
+
+#### Type 0x03
+Quantized float values. One per frame. Missing values should repeat the last one.
+
+Values are computed using the following formulas:  
+value: p + dp * cp
+
+##### Header
+|offset|size|c type  |description       |
+|------|----|--------|------------------|
+|0x00  |4   |float   | value (p)        |
+|0x04  |4   |float   | value delta (dp) |
+
+##### Values
+|offset|size|c type  |description         |
+|------|----|--------|--------------------|
+|0x00  |2   |uint16_t| value quantum (cp) |
+
 #### Type 0x04
 Hermit interpolated values using quantized float data at key-frames.
 
 Values at a key-frame are computed using the following formulas:  
-value: p + dp * cp  
+value: p + dp * cp
 incoming derivative: m0 + dm0 * cm0  
 outgoing derivative: m1 + dm1 * cm1  
 
@@ -199,6 +240,7 @@ Each different record type corresponds to a different data encoding. Data are lo
 
 #### Type 0x00
 The value is constant over the animation and given by the record float value.
+
 #### Type 0x01
 The value for each frame is given in a float. Missing values should repeat the last one. Floats are packed.
 

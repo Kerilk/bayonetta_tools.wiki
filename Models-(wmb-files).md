@@ -228,6 +228,7 @@ The following table will describe each bones involved in animation. This table i
 | 78 | 6 | glasses attach, middle of head |
 | 107 | 3 or 2 | right butterfly shadow wing |
 | 108 | 3 or 2 | left butterfly shadow wing |
+| 149 |   | summoning hair connector bone |
 | 197 | 3 | base of cutscene neck |
 | 198 | 197 | middle of cutscene neck |
 | 199 | 198 | base of cutscene head |

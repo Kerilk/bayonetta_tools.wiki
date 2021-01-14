@@ -18,7 +18,7 @@ Nine values per bone and per frame can be encoded (a tenth seems to be possible 
 
 When a triplet is not present its default value is used. Translations have parent relative offset as default value. Rotations have 0.0 as default values. Scaling values have a default value of 1.0.
 
-It has to be noted that bone indexes found in motion files are absolute bone index and need to be converted for each model with a table given in the model file.
+It has to be noted that bone indexes found in motion files are absolute bone index and need to be converted for each model with a table given in the model file. Bone -1 is parent bone, which is usefull if the morion displaces a character for example.
 
 Values can be encoded in a number of ways ranging from one float value per frame to key-frame interpolated data using half floats.
 
